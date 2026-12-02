@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: all amd64 arm64
+Date: Wed, 02 Dec 2026 13:09:04 +0000
+Label: kibali-run
+Origin: Kibali
+Suite: stable
+MD5Sum:
+ 78e426cab86e6cef627645dcd49256fa              955 Packages
+ 42750ad57d9053e82b57a59c09a0fe1a              631 Packages.gz
+ 93a46071f086960fb0d14e9c1c428502              116 Release
+SHA1:
+ 8e8da683ede9e6a30296d95fa7d51aa95898ec02              955 Packages
+ 211228bb8cbdbc21f33b46ae5447b168cd75f64d              631 Packages.gz
+ 05de4435aa94e8eb06afe91a4a68adc621092823              116 Release
+SHA256:
+ e3f37705b9a4f88e7321642ab5356f651a852f15e5a67f2a98a0e6637db3cb32              955 Packages
+ df7910b9c49be41294a4e8d909cbf4934221307934012830641257f55181813c              631 Packages.gz
+ 6ab9c0c8ce522d76a6e8f9d6346e6fe3770f3a087140bfe3052336bf4b2d2702              116 Release
+SHA512:
+ ebe3ef03cba8d708299895b449e73f0a8e4087f55ed4988ad2b436b92dc4a52fadd304546d0a5d94784143bb31004138db9511efdd98feb90e4b9c437a72c038              955 Packages
+ 414e0e6c43c294992318a7111a4c1eb736d844386af2d555053b2fc91363eacf41e76c5eae50c6f977048c7c416bceb13b28529b1300fb9169489cb44c2a17f1              631 Packages.gz
+ 6b839cae9f88e0c4161671c2e1a3441626dfb15fa8e5432c350bf234397b3dbda2285992b442b7e578a1f1330138193f972151c18eb34adff1dd994b5c45f450              116 Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQQJn+P2yCVqVctBqWGlL9AAYvaemAUCaxAYcAAKCRClL9AAYvae
+mMCZAQDFOvrGDagfDXDK/qNH1rFcXbU5AA32hN7zCTGTnYgrvAEAqFX4sH3V3my+
+fycmsJDDf/UFnWtp41cx4o0aeGX6PQs=
+=wI/U
+-----END PGP SIGNATURE-----

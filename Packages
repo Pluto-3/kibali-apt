@@ -1,0 +1,21 @@
+Package: kibali-run
+Architecture: all
+Version: 1.1.0
+Priority: optional
+Section: admin
+Maintainer: Kibali <Pluto-3@users.noreply.github.com>
+Installed-Size: 40
+Depends: python3 (>= 3.8), openssl
+Filename: pool/kibali-run_1.1.0_all.deb
+Size: 6360
+MD5sum: 2a72f832e7a266b8d7d0c211dd537437
+SHA1: 29c2adf70255aa4ae63e446b693e4221050dce10
+SHA256: 3fde300fe2fd5cb92609102af1473d62ae245dbedf005f23567ead39098d025c
+SHA512: 6c05e045318406dd7ac302201eb77bc83c7182de8d2a3f3dafbc864224d8b8f1b2e6006bc91e595f19ff3a9bf567ad5a25e8b0f563da57bf7694788d57515526
+Homepage: https://github.com/Pluto-3/kibali-apt
+Description: start an app with its settings from Kibali
+ kibali-run fetches an app's settings from Kibali at start and hands them to
+ the app as environment variables. Nothing is kept on disk except the server's
+ connection key and an encrypted last good copy for when Kibali is down.
+ Connect a server once with: sudo kibali-run connect <kibali address> <code>
+
